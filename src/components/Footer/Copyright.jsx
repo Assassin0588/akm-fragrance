@@ -62,19 +62,19 @@ const Copyright = () => {
   ]
 
   return (
-    <footer className="w-full bg-white border-t border-gray-200 mt-auto">
+    <footer className="w-full bg-black  border-t border-gray-700 mt-auto">
       {/* Promo Features Bar */}
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 sm:py-6">
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 sm:gap-6">
           {promoItems.map((item, index) => (
             <div
               key={index}
-              className="flex items-center justify-center gap-2 p-2.5 sm:p-3 rounded-lg bg-black  border border-black hover:bg-black transition-colors text-center"
+              className="flex items-center justify-center gap-2 p-2.5 sm:p-3 rounded-lg bg-[#c8ad68]  border border-black hover:bg-black transition-colors text-center"
             >
-              <div className="text-white">
+              <div className="text-black">
                 {item.icon}
               </div>
-              <span className="text-xs sm:text-sm font-medium text-white">
+              <span className="text-xs sm:text-sm font-medium text-black">
                 {item.title}
               </span>
             </div>
@@ -83,8 +83,8 @@ const Copyright = () => {
       </div>
 
       {/* Bottom Copyright Text */}
-      <div className="border-t border-gray-100 py-3 sm:py-4 bg-linear-to-r from-black to-black">
-        <p className="text-center text-xs sm:text-sm text-gray-200 px-4">
+      <div className="border-t border-[#c8ad68] py-3 sm:py-4 bg-linear-to-r from-black to-black">
+        <p className="text-center text-xs sm:text-sm text-[#c8ad68] px-4">
           &copy; {year} AKM Fragrance. All rights reserved.
         </p>
       </div>

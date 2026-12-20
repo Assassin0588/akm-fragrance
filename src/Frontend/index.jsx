@@ -3,7 +3,7 @@ import About from "./About/About"
 import Contact from "./Contact/Contact"
 import Add from "./Add/Add"
 import Product from "./Product/Product"
-import { Route, Routes } from "react-router-dom"
+import { Navigate, Route, Routes } from "react-router-dom"
 
 const Frontend = () => {
   return (
@@ -15,6 +15,7 @@ const Frontend = () => {
         <Route path="about" element={<About />} />
         <Route path="contact" element={<Contact />} />
         <Route path="add" element={<Add />} />
+        <Route path="*" element={<Navigate to="/" replace />} />
       </Routes>
     </>
   )

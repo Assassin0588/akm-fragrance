@@ -1,4 +1,4 @@
-import Frontend from './pages/Frontend/index.jsx'
+import Frontend from './Frontend/index.jsx'
 
 const App = () => {
   return (

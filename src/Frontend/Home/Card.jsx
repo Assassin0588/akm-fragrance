@@ -6,7 +6,7 @@ const Card = ({
   onImageClick,
 }) => {
   return (
-    <article className="@container z-10 flex h-full flex-col overflow-hidden rounded-xl bg-white ring-1 ring-yellow-200 transition-all duration-500  hover:ring-yellow-400 shadow-lg hover:shadow-yellow-400/40 hover:scale-105">
+    <article className="@container z-10 flex h-full flex-col overflow-hidden rounded-md bg-neutral-1000 ring-1 ring-[#c8ad68] transition-all duration-500  hover:ring-[#c8ad68] shadow-lg hover:shadow-yellow-400/40 hover:scale-105">
       <div
         className={`aspect-3/2 w-full bg-contain bg-no-repeat  overflow-hidden bg-neutral-100 ${onImageClick ? "cursor-pointer" : ""}`}
         onClick={onImageClick}
@@ -25,23 +25,23 @@ const Card = ({
       </div>
 
       <div className="flex flex-1 flex-col p-3.5 @3xs:p-5">
-        <h3 className="text-xl font-bold text-yellow-600 line-clamp-1 hover:underline hover:cursor-pointer">
+        <h3 className="text-sm sm:text-xl font-bold text-yellow-600 line-clamp-1 hover:underline hover:cursor-pointer">
           {title}
         </h3>
 
         {/* Price & Action Buttons */}
 
-        <div className="mt-auto gap-2.5  pt-3 @3xs:flex-row @3xs:items-center @3xs:justify-between @3xs:gap-2">
-          <span className="text-lg font-bold whitespace-nowrap text-yellow-600">
-            Price : </span><span className="text-lg font-bold whitespace-nowrap text-black">{price}</span>
+        <div className="mt-auto gap-2.5 sm:pt-3 pt-2 @3xs:flex-row @3xs:items-center @3xs:justify-between @3xs:gap-2">
+          <span className="text-sm sm:text-lg font-bold whitespace-nowrap text-yellow-600">
+            Price : </span><span className="text-sm sm:text-lg font-bold whitespace-nowrap text-[#c8ad68]">{price}</span>
           
 
           {/* buy now */}
 
             <button
               type="button"
-              onClick={() => window.open("https://wa.me/03206733668")}
-              className="w-full mt-2 flex justify-center gap-2 text-yellow-600 cursor-pointer rounded-lg hover:bg-yellow-600  px-3 py-1.5 text-sm font-bold whitespace-nowrap hover:text-black transition-colors duration-200bg-white text-yellow border border-yellow-600 active:bg-black @3xs:flex-none @3xs:px-3.5 @3xs:py-2">
+              onClick={() => window.open("https://wa.me/+923206733668", "_blank", "noopener,noreferrer")}
+              className="w-full mt-2 flex justify-center gap-2 text-yellow-600 cursor-pointer rounded-lg hover:bg-yellow-600 px-3 py-1.5 text-sm font-bold whitespace-nowrap hover:text-black transition-colors duration-200 bg-white border border-yellow-600 active:bg-black @3xs:flex-none @3xs:px-3.5 @3xs:py-2">
               Buy Now
             </button>
 
@@ -51,7 +51,7 @@ const Card = ({
               type="button"
               title="Add to cart"
               aria-label="Add to cart"
-              className="w-full mt-2 flex justify-center gap-2 text-yellow-600 cursor-pointer rounded-lg hover:bg-yellow-600  px-3 py-1.5 text-sm font-bold whitespace-nowrap hover:text-black transition-colors duration-200bg-white text-yellow border border-yellow-600 active:bg-black @3xs:flex-none @3xs:px-3.5 @3xs:py-2"
+              className="w-full mt-2 flex justify-center gap-2 text-yellow-600 cursor-pointer rounded-lg hover:bg-yellow-600 px-3 py-1.5 text-sm font-bold whitespace-nowrap hover:text-black transition-colors duration-200 bg-white border border-yellow-600 active:bg-black @3xs:flex-none @3xs:px-3.5 @3xs:py-2"
               onClick={onCartClick}
             >
               <svg

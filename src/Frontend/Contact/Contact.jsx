@@ -1,5 +1,5 @@
-import Navbar from '../../../components/Header/Navbar'
-import Copyright from '../../../components/Footer/Copyright'
+import Navbar from "../../components/Header/Navbar";
+import Copyright from "../../components/Footer/Copyright";
 
 const Contact = () => {
   return (

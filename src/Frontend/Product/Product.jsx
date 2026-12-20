@@ -1,19 +1,19 @@
 import { useState } from "react"
 import { message } from "antd"
-import Navbar from "../../../components/Header/Navbar"
-import Copyright from "../../../components/Footer/Copyright"
-import Card from "../Home/Card";
-import creed from '../../../assets/creed.jpeg'
-import myself from '../../../assets/myself.jpeg'
-import janan from '../../../assets/janan.jpeg'
-import sport from '../../../assets/sport.jpeg'
-import coolwater from '../../../assets/coolwater.jpeg'
-import creed2 from '../../../assets/creedaventus.jpeg'
-import ghulaf from '../../../assets/ghulaf.jpeg'
-import husn from '../../../assets/husn.jpeg'
-import ofc from '../../../assets/officeman.jpeg'
-import white from '../../../assets/whiteoud.jpeg'
-import zarar from '../../../assets/zarar.jpeg'
+import Navbar from "../../components/Header/Navbar"
+import Copyright from "../../components/Footer/Copyright"
+import Card from "../Home/Card"
+import creed from "../../assets/creed.jpeg"
+import myself from "../../assets/myself.jpeg"
+import janan from "../../assets/janan.jpeg"
+import sport from "../../assets/sport.jpeg"
+import coolwater from "../../assets/coolwater.jpeg"
+import creed2 from "../../assets/creedaventus.jpeg"
+import ghulaf from "../../assets/ghulaf.jpeg"
+import husn from "../../assets/husn.jpeg"
+import ofc from "../../assets/officeman.jpeg"
+import white from "../../assets/whiteoud.jpeg"
+import zarar from "../../assets/zarar.jpeg"
 
 
 const products = [
@@ -23,7 +23,7 @@ const products = [
     title: "Aventus creed.",
     // description: "Advanced Mitochondrial Formula is a nutritional supplement designed to complement your wellness routine with a focus on cellular energy and vitality. Explore the formula and ingredient information to learn how it may fit alongside your everyday habits for healthy aging and an active lifestyle.",
     price: "166.63$  ",
-    link: "https://www.advancedbionutritionals.com/DS24/Advanced-Mitochondrial/Too-Tired-To-Enjoy-It/HD.htm#aff=asimali873521aa76",
+    
   },
   {
     id: 2,
@@ -31,7 +31,7 @@ const products = [
     title: "Myself",
     // description: "CleanseSana is a supplement featuring plant compounds and live bacterial cultures, presented for people interested in digestive wellness and a thoughtful daily routine. Review the product details and ingredients to see whether it matches your personal preferences and wellness goals.",
     price: "155.10$ ",
-    link: "https://cleansesana.com/cleansesana-pdp-fe#aff=asimali873521aa76",
+
   },
   {
     id: 3,
@@ -39,7 +39,7 @@ const products = [
     title: "Janan Sports.",
     // description: "CircO2 is marketed as an oxygen-booster and circulation-support supplement. It is positioned for adults interested in supporting healthy circulation, stamina, and an active lifestyle. Explore the product details and ingredients before deciding whether it belongs in your wellness routine.",
     price: "128.64$ ",
-    link: 'https://www.advancedbionutritionals.com/DS24/Nitric-Oxide-Supplements/Superhuman-At-70/HD.htm#aff=asimali873521aa76',
+
   },
   {
     id: 4,
@@ -47,7 +47,7 @@ const products = [
     title: "Aventus creed.",
     // description: "The Official Smoothie Diet is a 21-day digital program built around smoothie recipes and simple, practical meal ideas. It is designed for people who want an approachable structure, more fruit-and-vegetable options, and a straightforward way to explore smoothie-based meals.",
     price: "26.83$ ",
-    link: "https://official.smoothiediet.com/#aff=asimali873521aa76"
+
   },
   {
     id: 5,
@@ -55,7 +55,7 @@ const products = [
     title: "Zarar.",
     // description: "The Official Smoothie Diet is a 21-day digital program built around smoothie recipes and simple, practical meal ideas. It is designed for people who want an approachable structure, more fruit-and-vegetable options, and a straightforward way to explore smoothie-based meals.",
     price: "26.83$ ",
-    link: "https://official.smoothiediet.com/#aff=asimali873521aa76"
+
   },
   {
     id: 6,
@@ -63,7 +63,7 @@ const products = [
     title: "Janan Sports.",
     // description: "The Official Smoothie Diet is a 21-day digital program built around smoothie recipes and simple, practical meal ideas. It is designed for people who want an approachable structure, more fruit-and-vegetable options, and a straightforward way to explore smoothie-based meals.",
     price: "26.83$ ",
-    link: "https://official.smoothiediet.com/#aff=asimali873521aa76"
+
   },
   {
     id: 7,
@@ -71,7 +71,7 @@ const products = [
     title: "White Oud.",
     // description: "The Official Smoothie Diet is a 21-day digital program built around smoothie recipes and simple, practical meal ideas. It is designed for people who want an approachable structure, more fruit-and-vegetable options, and a straightforward way to explore smoothie-based meals.",
     price: "26.83$ ",
-    link: "https://official.smoothiediet.com/#aff=asimali873521aa76"
+
   },
   {
     id: 8,
@@ -79,7 +79,7 @@ const products = [
     title: "Office For Men",
     // description: "The Official Smoothie Diet is a 21-day digital program built around smoothie recipes and simple, practical meal ideas. It is designed for people who want an approachable structure, more fruit-and-vegetable options, and a straightforward way to explore smoothie-based meals.",
     price: "26.83$ ",
-    link: "https://official.smoothiediet.com/#aff=asimali873521aa76"
+
   },
   {
     id: 9,
@@ -87,7 +87,7 @@ const products = [
     title: "Husn-e-Yousaf.",
     // description: "The Official Smoothie Diet is a 21-day digital program built around smoothie recipes and simple, practical meal ideas. It is designed for people who want an approachable structure, more fruit-and-vegetable options, and a straightforward way to explore smoothie-based meals.",
     price: "26.83$ ",
-    link: "https://official.smoothiediet.com/#aff=asimali873521aa76"
+
   },
   {
     id: 10,
@@ -95,7 +95,7 @@ const products = [
     title: "Cool Water.",
     // description: "The Official Smoothie Diet is a 21-day digital program built around smoothie recipes and simple, practical meal ideas. It is designed for people who want an approachable structure, more fruit-and-vegetable options, and a straightforward way to explore smoothie-based meals.",
     price: "26.83$ ",
-    link: "https://official.smoothiediet.com/#aff=asimali873521aa76"
+
   },
   {
     id: 11,
@@ -103,7 +103,7 @@ const products = [
     title: "Ghulaf-e-Kaaba.",
     // description: "The Official Smoothie Diet is a 21-day digital program built around smoothie recipes and simple, practical meal ideas. It is designed for people who want an approachable structure, more fruit-and-vegetable options, and a straightforward way to explore smoothie-based meals.",
     price: "26.83$ ",
-    link: "https://official.smoothiediet.com/#aff=asimali873521aa76"
+
   },
  
 ]
@@ -122,12 +122,12 @@ const Product = () => {
   }
 
   return (
-    <div className="min-h-screen flex flex-col bg-gray-50 w-full max-w-full overflow-x-hidden pt-16">
+    <div className="min-h-screen flex flex-col bg-neutral-950 w-full max-w-full overflow-x-hidden pt-16">
       <Navbar />
-      <main className="flex-1 max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 py-6 sm:py-8 w-full">
+      <main className="flex-1 max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 py-6 sm:py-8 w-full ">
         <div className="text-center mb-6 sm:mb-8 px-2">
-          <h1 className="text-2xl sm:text-3xl font-extrabold text-black">Welcome to Akm Fragrance</h1>
-          <p className="text-sm sm:text-base text-gray-500 mt-1 sm:mt-2">Explore our most popular products.</p>
+          <h1 className="text-2xl sm:text-3xl font-extrabold text-[#c8ad68]">Welcome to Akm Fragrance</h1>
+          <p className="text-sm sm:text-base mt-1 sm:mt-2 text-[#c8ad68]">Explore our most popular products.</p>
         </div>
 
         {/* Card Grid */}
@@ -165,6 +165,7 @@ const Product = () => {
             <div className="text-right p-4 border-b border-gray-100 sticky top-0 bg-white z-10">
               <button
                 type="button"
+                aria-label="Close product details"
                 onClick={() => setSelectedProduct(null)}
                 className="p-1.5 rounded-full text-gray-400 hover:text-gray-700 hover:bg-gray-100 transition-colors cursor-pointer"
               >
@@ -188,17 +189,20 @@ const Product = () => {
             {/* Body */}
             <div className="p-6 flex-1 flex flex-col justify-between">
               <div>
-                <h3 className="font-bold text-base sm:text-lg text-green-700">Title</h3>
+                <h3 className="font-bold text-base sm:text-lg text-yellow-600">Title</h3>
                 <h2 className="text-xl sm:text-2xl font-bold text-gray-800 line-clamp-3 mb-3">
                   {selectedProduct.title}
                 </h2>
-                <h3 className="font-bold text-base sm:text-lg  text-green-700">Description</h3>
-                <p className="text-gray-600 text-justify text-sm sm:text-base leading-relaxed mb-4">
-                  {selectedProduct.description}
-                </p>
-                <h3 className="font-bold text-base sm:text-lg text-green-700"></h3>
-                <span className="inline-block text-xl sm:text-2xl font-extrabold text-green-700">
-                  {selectedProduct.price}
+                {selectedProduct.description && (
+                  <>
+                    <h3 className="font-bold text-base sm:text-lg text-yellow-600">Description</h3>
+                    <p className="text-gray-600 text-justify text-sm sm:text-base leading-relaxed mb-4">
+                      {selectedProduct.description}
+                    </p>
+                  </>
+                )}
+                <span className="inline-block text-xl sm:text-2xl font-extrabold text-yellow-600">
+                  Price : <span className="text-black">{selectedProduct.price}</span>
                 </span>
               </div>
 

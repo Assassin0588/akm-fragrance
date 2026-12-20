@@ -19,7 +19,7 @@ const Navbar = () => {
 
   const navLinks = [
     { title: 'Home', path: '/' },
-    { title: 'product', path: '/product' },
+    { title: 'Product', path: '/product' },
     { title: 'About', path: '/about' },
     { title: 'Contact', path: '/contact' },
   ]
@@ -43,11 +43,11 @@ const Navbar = () => {
               <div className="w-11 h-11 sm:w-12 sm:h-12 rounded-xl overflow-hidden bg-black ring-2 ring-amber-300/75 shadow-md shrink-0">
                 <img
                   src={logo}
-                  alt="Akm Fragance"
+                  alt="Akm Fragrance"
                   className="w-full h-full object-cover object-center scale-[1.15]"
                 />
               </div>
-              <span className="text-white font-bold drop-shadow-xs">Akm Fragance</span>
+              <span className="text-[#c8ad68] font-bold drop-shadow-xs">AKM Fragrance</span>
             </Link>
           </div>
 
@@ -123,7 +123,7 @@ const Navbar = () => {
 
       {/* Mobile Left-Side Drawer Sidebar */}
       <div
-        className={`fixed inset-0 z-50 md:hidden transition-visibility duration-300 ${isOpen ? 'visible pointer-events-auto' : 'invisible pointer-events-none'
+        className={`fixed inset-0 z-50 md:hidden transition-all duration-300 ${isOpen ? 'visible pointer-events-auto' : 'invisible pointer-events-none'
           }`}
       >
         {/* Backdrop Overlay */}
@@ -146,11 +146,11 @@ const Navbar = () => {
                 <div className="w-11 h-11 rounded-xl overflow-hidden bg-black ring-2 ring-amber-300/75 shadow-md shrink-0">
                   <img
                     src={logo}
-                    alt="Akm Fragance"
+                    alt="Akm Fragrance"
                     className="w-full h-full object-cover object-center scale-[1.15]"
                   />
                 </div>
-                <span className="text-lg font-bold text-white">Akm Fragance</span>
+                <span className="text-lg font-bold text-white">Akm Fragrance</span>
               </div>
               <button
                 type="button"

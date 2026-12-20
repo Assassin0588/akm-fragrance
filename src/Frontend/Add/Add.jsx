@@ -1,8 +1,8 @@
 import { useState } from 'react'
-import Navbar from '../../../components/Header/Navbar'
 import { Link } from 'react-router-dom'
 import { message } from 'antd'
-import Copyright from '../../../components/Footer/Copyright'
+import Navbar from "../../components/Header/Navbar";
+import Copyright from "../../components/Footer/Copyright";
 
 const Add = () => {
   const [cartItems, setCartItems] = useState(() => JSON.parse(localStorage.getItem('cart')) || [])
@@ -65,7 +65,7 @@ const Add = () => {
                 className="bg-white rounded-xl shadow-md border border-gray-100 overflow-hidden flex flex-col justify-between hover:scale-105 hover:border hover:border-green-300 transition-all duration-300 cursor-pointer"
               >
                 {item.image && (
-                  <div className="aspect- 3/2 w-full bg-gray-100 overflow-hidden">
+                  <div className="aspect-3/2 w-full bg-gray-100 overflow-hidden">
                     <img
                       src={item.image}
                       alt={item.title}
@@ -77,8 +77,12 @@ const Add = () => {
                   <div>
                     <h3 className="font-bold text-base sm:text-lg text-green-700">Title</h3>
                     <h3 className="font-bold text-lg text-gray-800">{item.title}</h3>
-                    <h3 className="font-bold text-base sm:text-lg text-green-700">Description</h3>
-                    <p className="text-sm text-gray-500 line-clamp-2 mt-1">{item.description}</p>
+                    {item.description && (
+                      <>
+                        <h3 className="font-bold text-base sm:text-lg text-green-700">Description</h3>
+                        <p className="text-sm text-gray-500 line-clamp-2 mt-1">{item.description}</p>
+                      </>
+                    )}
                   </div>
                   <div className="flex items-center justify-between pt-4 mt-3 border-t border-gray-100">
                     <span className="text-lg font-bold text-green-700">{item.price}</span>
@@ -91,7 +95,8 @@ const Add = () => {
                     </button>
                   </div>
                   <button
-                      onClick={() => window.open(item.link, '_blank')}
+                      type="button"
+                      onClick={() => window.open(item.link || 'https://wa.me/03206733668', '_blank', 'noopener,noreferrer')}
                       className="mt-2 bg-green-600 text-white text-sm font-medium px-4 py-2 rounded-lg transition-colors cursor-pointer"
                     >
                       Buy now

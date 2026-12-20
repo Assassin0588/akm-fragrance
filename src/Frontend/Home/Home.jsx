@@ -1,14 +1,15 @@
-// import bg from "../../../assets/background.jpeg"
+import bg from "../../assets/background.jpeg"
 import { Link } from "react-router-dom"
-import Copyright from "../../../components/Footer/Copyright"
-import Navbar from "../../../components/Header/Navbar"
+import Copyright from "../../components/Footer/Copyright"
+import Navbar from "../../components/Header/Navbar"
+
 const Home = () => {
   return (
     <>
       <Navbar />
       <section
-        className="relative w-full min-h-screen flex items-center bg-[#080808] bg-cover bg-center md:bg-right bg-no-repeat overflow-hidden text-[#f4f1ea] font-sans"
-        style={{ backgroundImage: "url('/hero-bg.jpg')" }}
+        className="relative w-full min-h-screen flex items-center bg-[#080808] bg-cover bg-center md:bg-right bg-no-repeat overflow-hidden text-[#f4f1ea] font-sans pt-16"
+        style={{ backgroundImage: `url(${bg})` }}
       >
         {/* Gradient Overlay for Readability */}
         <div
@@ -17,20 +18,9 @@ const Home = () => {
         />
 
         {/* Main Container */}
-        <div className="relative z-2 w-full max-w-1320px min-h-screen mx-auto px-6 py-8 md:px-[6%] md:py-10 flex flex-col justify-start md:justify-center">
-          {/* Top-Left Brand Logo */}
-          <header className="mb-12 md:mb-0 md:absolute md:top-9 md:left-[6%]">
-            <a href="#home" className="inline-block">
-              <img
-                src=""
-                alt="AKM Fragrance"
-                className="h-70px md:h-92px w-auto block"
-              />
-            </a>
-          </header>
-
+        <div className="relative z-2 w-full max-w-1320px min-h-[calc(100vh-4rem)] mx-auto px-6 py-12 md:px-[6%] md:py-10 flex flex-col justify-center">
           {/* Hero Copy & Actions */}
-          <div className="max-w-580px mt-5 md:mt-16">
+          <div className="max-w-580px">
             <p className="text-[0.78rem] font-medium tracking-[2.2px] uppercase text-[#c8ad68] mb-18px">
               AKM Fragrance <span className="mx-2">|</span> The Signature Collection
             </p>
