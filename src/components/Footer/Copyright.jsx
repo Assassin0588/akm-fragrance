@@ -3,7 +3,7 @@ const Copyright = () => {
 
   const promoItems = [
     {
-      title: "Shipping All Over The World",
+      title: "Shipping All Over Pakistan",
       icon: (
         <svg
           className="w-5 h-5 "
@@ -62,14 +62,14 @@ const Copyright = () => {
   ]
 
   return (
-    <footer className="w-full bg-black  border-t border-gray-700 mt-auto">
+    <footer className="w-full bg-black  border-t border-black mt-auto">
       {/* Promo Features Bar */}
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 sm:py-6">
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 sm:gap-6">
           {promoItems.map((item, index) => (
             <div
               key={index}
-              className="flex items-center justify-center gap-2 p-2.5 sm:p-3 rounded-lg bg-[#c8ad68]  border border-black hover:bg-black transition-colors text-center"
+              className="flex items-center justify-center gap-2 p-2.5 sm:p-3 rounded-lg bg-[#ecd381] cursor-pointer  border border-black hover:bg-[#c2ad7a] transition-colors text-center"
             >
               <div className="text-black">
                 {item.icon}
@@ -84,7 +84,7 @@ const Copyright = () => {
 
       {/* Bottom Copyright Text */}
       <div className="border-t border-[#c8ad68] py-3 sm:py-4 bg-linear-to-r from-black to-black">
-        <p className="text-center text-xs sm:text-sm text-[#c8ad68] px-4">
+        <p className="text-center text-xs sm:text-sm text-[#ecd381] px-4">
           &copy; {year} AKM Fragrance. All rights reserved.
         </p>
       </div>

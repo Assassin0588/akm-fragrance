@@ -21,13 +21,13 @@ const Add = () => {
   }
 
   return (
-    <div className="min-h-screen flex flex-col bg-gray-50 pt-16">
+    <div className="min-h-screen flex flex-col pt-16 bg-neutral-950">
       <Navbar />
-      <main className="flex-1 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 w-full">
+      <main className="flex-1 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 w-full ">
         <div className="flex items-center justify-between mb-8">
           <div>
-            <h1 className="text-3xl font-bold text-green-900">Your Cart</h1>
-            <p className="text-gray-500 mt-1">
+            <h1 className="text-3xl font-bold text-[#ecd381]">Your Cart</h1>
+            <p className="text-[#ecd381] mt-1">
               {cartItems.length} {cartItems.length === 1 ? 'item' : 'items'} in your basket
             </p>
           </div>
@@ -42,27 +42,27 @@ const Add = () => {
         </div>
 
         {cartItems.length === 0 ? (
-          <div className="bg-white rounded-xl shadow-sm p-12 text-center border border-gray-100">
-            <div className="w-16 h-16 bg-green-100 text-green-600 rounded-full flex items-center justify-center mx-auto mb-4">
+          <div className="bg-neutral-900 rounded-xl shadow-sm p-12 text-center border border-[#91752e]">
+            <div className="w-16 h-16 bg-[#c8ad68]/25 text-[#91752e] rounded-full flex items-center justify-center mx-auto mb-4">
               <svg xmlns="http://www.w3.org/2000/svg" className="w-8 h-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z" />
               </svg>
             </div>
-            <h3 className="text-lg font-semibold text-gray-800">Your basket is empty</h3>
-            <p className="text-gray-500 text-sm mt-1 mb-6">Looks like you haven't added any items yet.</p>
+            <h3 className="text-lg font-semibold text-[#ecd381]">Your basket is empty</h3>
+            <p className="text-[#ecd381] text-sm mt-1 mb-6">Looks like you haven't added any items yet.</p>
             <Link
               to="/home"
-              className="inline-block bg-green-700 hover:bg-green-800 text-white font-medium px-6 py-2.5 rounded-lg transition-colors"
+              className="inline-block bg-[#917c38] hover:bg-[#7a6028] text-white font-medium px-6 py-2.5 rounded-lg transition-colors"
             >
               Back to Home
             </Link>
           </div>
         ) : (
-          <div className="grid transition-all duration-300 cursor-pointer grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <div className="grid transition-all duration-300 cursor-pointer grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
             {cartItems.map((item) => (
               <div
                 key={item.id}
-                className="bg-white rounded-xl shadow-md border border-gray-100 overflow-hidden flex flex-col justify-between hover:scale-105 hover:border hover:border-green-300 transition-all duration-300 cursor-pointer"
+                className="container z-10 flex h-full flex-col overflow-hidden rounded-md bg-neutral-1000 ring-1 ring-[#c8ad68] transition-all duration-500  hover:ring-[#c8ad68] shadow-lg hover:shadow-yellow-400/40 hover:scale-105"
               >
                 {item.image && (
                   <div className="aspect-3/2 w-full bg-gray-100 overflow-hidden">
@@ -75,18 +75,14 @@ const Add = () => {
                 )}
                 <div className="p-4 flex-1 flex flex-col justify-between">
                   <div>
-                    <h3 className="font-bold text-base sm:text-lg text-green-700">Title</h3>
-                    <h3 className="font-bold text-lg text-gray-800">{item.title}</h3>
-                    {item.description && (
-                      <>
-                        <h3 className="font-bold text-base sm:text-lg text-green-700">Description</h3>
-                        <p className="text-sm text-gray-500 line-clamp-2 mt-1">{item.description}</p>
-                      </>
-                    )}
+                    <h3 className="font-bold text-sm sm:text-lg text-yellow-600">{item.title}</h3>
                   </div>
-                  <div className="flex items-center justify-between pt-4 mt-3 border-t border-gray-100">
-                    <span className="text-lg font-bold text-green-700">{item.price}</span>
-                    
+                  <div className="flex items-center justify-between md:pt-4 md:pb-4 pt-1 pb-2">
+                    <div>
+                      <span className="text-sm sm:text-lg font-bold whitespace-nowrap text-yellow-600">
+                        Price : </span>
+                      <span className="text-sm sm:text-lg font-bold whitespace-nowrap text-[#c8ad68]">{item.price}</span>
+                    </div>
                     <button
                       onClick={() => handleRemove(item.id)}
                       className="text-red-500 hover:text-red-700 text-sm font-semibold cursor-pointer"
@@ -95,12 +91,12 @@ const Add = () => {
                     </button>
                   </div>
                   <button
-                      type="button"
-                      onClick={() => window.open(item.link || 'https://wa.me/03206733668', '_blank', 'noopener,noreferrer')}
-                      className="mt-2 bg-green-600 text-white text-sm font-medium px-4 py-2 rounded-lg transition-colors cursor-pointer"
-                    >
-                      Buy now
-                    </button>
+                    type="button"
+                    onClick={() => window.open(item.link || 'https://wa.me/03206733668', '_blank', 'noopener,noreferrer')}
+                    className="mt-2 bg-white text-yellow-600 text-sm font-medium hover:bg-yellow-600 hover:text-white px-4 py-2 rounded-lg transition-colors cursor-pointer"
+                  >
+                    Buy now
+                  </button>
                 </div>
               </div>
             ))}

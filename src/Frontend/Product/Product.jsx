@@ -126,8 +126,8 @@ const Product = () => {
       <Navbar />
       <main className="flex-1 max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 py-6 sm:py-8 w-full ">
         <div className="text-center mb-6 sm:mb-8 px-2">
-          <h1 className="text-2xl sm:text-3xl font-extrabold text-[#c8ad68]">Welcome to Akm Fragrance</h1>
-          <p className="text-sm sm:text-base mt-1 sm:mt-2 text-[#c8ad68]">Explore our most popular products.</p>
+          <h1 className="text-2xl sm:text-3xl font-extrabold text-[#ecd381]">Welcome to AKM Fragrance</h1>
+          <p className="text-sm sm:text-base mt-1 sm:mt-2 text-[#ecd381]">Explore our most popular products.</p>
         </div>
 
         {/* Card Grid */}
@@ -160,14 +160,14 @@ const Product = () => {
           />
 
           {/* Sidebar (Full screen on mobile, right side drawer on desktop) */}
-          <div className="relative z-10 w-full md:w-1/2 md:max-w-2xl h-full bg-white shadow-2xl flex flex-col overflow-y-auto animate-in slide-in-from-right duration-300">
+          <div className="relative z-10 w-full md:w-1/2 md:max-w-2xl h-full bg-neutral-900 shadow-2xl flex flex-col overflow-y-auto animate-in slide-in-from-right duration-300">
             {/* Header */}
-            <div className="text-right p-4 border-b border-gray-100 sticky top-0 bg-white z-10">
+            <div className="text-right p-4 border-b border-neutral-800 sticky top-0 bg-neutral-900 z-10">
               <button
                 type="button"
                 aria-label="Close product details"
                 onClick={() => setSelectedProduct(null)}
-                className="p-1.5 rounded-full text-gray-400 hover:text-gray-700 hover:bg-gray-100 transition-colors cursor-pointer"
+                className="p-1.5 rounded-full text-[#ecd381] hover:text-gray-700 hover:bg-gray-100 transition-colors cursor-pointer"
               >
                 <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M6 18L18 6M6 6l12 12" />
@@ -177,7 +177,7 @@ const Product = () => {
 
             {/* Image */}
             <div className="px-4 pt-4">
-              <div className="relative w-full aspect-3/2 rounded-xl shadow-sm overflow-hidden bg-gray-100 border border-gray-100">
+              <div className="relative w-full aspect-3/2 rounded-xl shadow-sm overflow-hidden bg-gray-100 border border-[#ecd381]">
                 <img
                   src={selectedProduct.image}
                   alt={selectedProduct.title}
@@ -189,8 +189,7 @@ const Product = () => {
             {/* Body */}
             <div className="p-6 flex-1 flex flex-col justify-between">
               <div>
-                <h3 className="font-bold text-base sm:text-lg text-yellow-600">Title</h3>
-                <h2 className="text-xl sm:text-2xl font-bold text-gray-800 line-clamp-3 mb-3">
+                <h2 className="text-5xl sm:text-2xl font-bold text-yellow-600 line-clamp-3 mb-3">
                   {selectedProduct.title}
                 </h2>
                 {selectedProduct.description && (
@@ -201,8 +200,8 @@ const Product = () => {
                     </p>
                   </>
                 )}
-                <span className="inline-block text-xl sm:text-2xl font-extrabold text-yellow-600">
-                  Price : <span className="text-black">{selectedProduct.price}</span>
+                <span className="inline-block text-4xl sm:text-2xl font-extrabold text-yellow-600">
+                  Price : <span className="text-[#ecd381]">{selectedProduct.price}</span>
                 </span>
               </div>
 

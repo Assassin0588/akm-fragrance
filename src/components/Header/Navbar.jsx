@@ -47,7 +47,7 @@ const Navbar = () => {
                   className="w-full h-full object-cover object-center scale-[1.15]"
                 />
               </div>
-              <span className="text-[#c8ad68] font-bold drop-shadow-xs">AKM Fragrance</span>
+              <span className="text-[#ecd381] font-bold drop-shadow-xs">AKM Fragrance</span>
             </Link>
           </div>
 
@@ -58,7 +58,7 @@ const Navbar = () => {
                 key={link.title}
                 to={link.path}
                 className={`font-medium transition-all duration-200 px-4 py-1.5 rounded-md text-sm tracking-wide uppercase ${isActive(link.path)
-                  ? 'bg-white/15 text-white font-semibold backdrop-blur-sm border border-white/20 shadow-sm'
+                  ? 'bg-[#c8ad68]/25 text-white font-semibold backdrop-blur-sm border border-[#c8ad68] shadow-sm'
                   : 'text-gray-300 hover:bg-white/10 hover:text-white'
                   }`}
               >
@@ -73,8 +73,8 @@ const Navbar = () => {
               to="/add"
               title="Add to cart"
               className={`flex items-center justify-center gap-2 px-4 py-2 rounded-lg text-sm font-semibold transition-all duration-200 ${location.pathname === '/add'
-                ? 'bg-white text-black shadow-md'
-                : 'bg-gray-200/15 hover:bg-white hover:text-black text-gray-200 border border-gray-300/30 backdrop-blur-sm'
+                ? 'bg-[#c8ad68]/25 text-white font-semibold backdrop-blur-sm border border-[#c8ad68] shadow-sm'
+                : 'text-gray-300 hover:bg-white/10 hover:text-white border border-[#ecd381]/20'
                 }`}
             >
               <svg

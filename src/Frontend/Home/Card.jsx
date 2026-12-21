@@ -18,16 +18,21 @@ const Card = ({
             className="size-full  object-contain transition-transform duration-300 hover:scale-105"
           />
         ) : (
-          <div className="flex size-full items-center justify-center bg-gray-50 text-xs text-gray-400 @3xs:text-sm">
+          <div className="flex size-full items-center justify-center bg-[#ecd381] text-xs text-[#ecd381] @3xs:text-sm">
             No Image
           </div>
         )}
       </div>
 
       <div className="flex flex-1 flex-col p-3.5 @3xs:p-5">
+        <div className="flex flex-row justify-between">
         <h3 className="text-sm sm:text-xl font-bold text-yellow-600 line-clamp-1 hover:underline hover:cursor-pointer">
           {title}
         </h3>
+        <p className="text-sm sm:text-base text-[#c8ad68] font-semibold sm:mt-1 line-clamp-2">
+          100ml
+        </p>
+        </div>
 
         {/* Price & Action Buttons */}
 

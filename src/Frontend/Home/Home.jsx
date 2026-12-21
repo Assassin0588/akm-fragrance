@@ -9,7 +9,7 @@ const Home = () => {
       <Navbar />
       <section
         className="relative w-full min-h-screen flex items-center bg-[#080808] bg-cover bg-center md:bg-right bg-no-repeat overflow-hidden text-[#f4f1ea] font-sans pt-16"
-        style={{ backgroundImage: `url(${bg})` }}
+        style={{ backgroundImage: `url(${bg})`}}
       >
         {/* Gradient Overlay for Readability */}
         <div
