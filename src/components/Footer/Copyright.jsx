@@ -84,7 +84,8 @@ const Copyright = () => {
         {/* Contact Info Strip */}
         <div className="mt-6 pt-5 border-t border-[#c8ad68]/25 grid grid-cols-1 sm:grid-cols-3 gap-4 text-center sm:text-left">
           <a
-            href="tel:03206733668"
+            href="https://wa.me/923206733668"
+            target="_blank"
             className="flex items-center justify-center sm:justify-start gap-2.5 text-xs sm:text-sm text-[#e5dfd1] hover:text-[#ecd381] transition-colors"
           >
             <svg className="w-4 h-4 text-[#c8ad68] shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">

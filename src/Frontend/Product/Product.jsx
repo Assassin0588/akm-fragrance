@@ -203,14 +203,15 @@ const Product = () => {
                 <span className="inline-block text-4xl sm:text-2xl font-extrabold text-yellow-600">
                   Price : <span className="text-[#ecd381]">{selectedProduct.price}</span>
                 </span>
+                <p className="text-yellow-600 font-bold text-2xl mt-2">100ml</p>
               </div>
 
               {/* Actions */}
-              <div className="space-y-3 pt-4 border-t border-gray-100 mt-auto">
+              <div className="space-y-3 pt-4  mt-auto">
                 <button
                   type="button"
                   onClick={() => window.open(selectedProduct.link, '_blank')}
-                  className="w-full bg-green-700 hover:bg-green-800 text-white font-semibold py-3 rounded-lg transition-colors cursor-pointer text-lg"
+                  className="w-full text-yellow-600 hover:bg-yellow-600 bg-white border-2 border-yellow-600 hover:text-black font-semibold py-3 rounded-lg transition-colors duration-300 cursor-pointer text-lg"
                 >
                   Buy now
                 </button>
@@ -220,7 +221,7 @@ const Product = () => {
                     handleCartClick(selectedProduct)
                     setSelectedProduct(null)
                   }}
-                  className="w-full bg-green-700 hover:bg-green-800 active:bg-green-900 text-white font-semibold py-3 rounded-lg transition-colors flex items-center justify-center gap-2 cursor-pointer shadow-md"
+                  className="w-full bg-white hover:bg-yellow-600 hover:text-black border-2 border-yellow-600 text-yellow-600 font-semibold py-3 rounded-lg transition-colors flex items-center justify-center gap-2 cursor-pointer shadow-md"
                 >
                   <svg xmlns="http://www.w3.org/2000/svg" className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
                     <path strokeLinecap="round" strokeLinejoin="round" d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z" />
@@ -231,7 +232,7 @@ const Product = () => {
                 <button
                   type="button"
                   onClick={() => setSelectedProduct(null)}
-                  className="w-full bg-gray-100 hover:bg-gray-200 text-gray-700 font-medium py-2.5 rounded-lg transition-colors cursor-pointer text-sm"
+                  className="w-full bg-yellow-600 hover:bg-yellow-400 hover:text-black text-white font-medium py-2.5 rounded-lg transition-colors cursor-pointer text-sm"
                 >
                   Back to browsing
                 </button>

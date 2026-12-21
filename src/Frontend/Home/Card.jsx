@@ -26,7 +26,7 @@ const Card = ({
 
       <div className="flex flex-1 flex-col p-3.5 @3xs:p-5">
         <div className="flex flex-row justify-between">
-        <h3 className="text-sm sm:text-xl font-bold text-yellow-600 line-clamp-1 hover:underline hover:cursor-pointer">
+        <h3 className="text-sm sm:text-xl font-bold text-yellow-600 line-clamp-2 md:line-clamp-1 hover:underline hover:cursor-pointer">
           {title}
         </h3>
         <p className="text-sm sm:text-base text-[#c8ad68] font-semibold sm:mt-1 line-clamp-2">
