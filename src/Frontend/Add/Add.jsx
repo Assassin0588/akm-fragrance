@@ -77,25 +77,26 @@ const Add = () => {
                   <div>
                     <h3 className="font-bold text-sm sm:text-lg text-yellow-600">{item.title}</h3>
                   </div>
-                  <div className="flex items-center justify-between md:pt-4 md:pb-4 pt-1 pb-2">
+                  <div className="justify-between md:pt-4 md:pb-4 pt-1 pb-2">
                     <div>
                       <span className="text-sm sm:text-lg font-bold whitespace-nowrap text-yellow-600">
                         Price : </span>
                       <span className="text-sm sm:text-lg font-bold whitespace-nowrap text-[#c8ad68]">{item.price}</span>
                     </div>
-                    <button
-                      onClick={() => handleRemove(item.id)}
-                      className="text-red-500 hover:text-red-700 text-sm font-semibold cursor-pointer"
-                    >
-                      Remove
-                    </button>
+
                   </div>
                   <button
                     type="button"
                     onClick={() => window.open(item.link || 'https://wa.me/03206733668', '_blank', 'noopener,noreferrer')}
-                    className="mt-2 bg-white text-yellow-600 text-sm font-medium hover:bg-yellow-600 hover:text-white px-4 py-2 rounded-lg transition-colors cursor-pointer"
+                    className="bg-white border border-yellow-600 text-yellow-600 text-xs sm:text-sm font-bold hover:bg-yellow-600 hover:text-black px-4 py-2 rounded-lg transition-colors cursor-pointer"
                   >
                     Buy now
+                  </button>
+                  <button
+                    onClick={() => handleRemove(item.id)}
+                    className=" mt-2 w-full bg-white border border-red-600 text-red-600 text-xs sm:text-sm font-bold hover:bg-red-600 hover:text-black px-4 py-2 rounded-lg transition-colors cursor-pointer"
+                  >
+                    Remove
                   </button>
                 </div>
               </div>

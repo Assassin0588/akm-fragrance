@@ -126,8 +126,8 @@ const Product = () => {
       <Navbar />
       <main className="flex-1 max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 py-6 sm:py-8 w-full ">
         <div className="text-center mb-6 sm:mb-8 px-2">
-          <h1 className="text-2xl sm:text-3xl font-extrabold text-[#ecd381]">Welcome to AKM Fragrance</h1>
-          <p className="text-sm sm:text-base mt-1 sm:mt-2 text-[#ecd381]">Explore our most popular products.</p>
+          <h1 className="text-2xl sm:text-3xl font-extrabold text-[#a89451]">Welcome to AKM Fragrance</h1>
+          <p className="text-sm sm:text-base mt-1 sm:mt-2 text-[#a89451]">Explore our most popular products.</p>
         </div>
 
         {/* Card Grid */}

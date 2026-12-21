@@ -49,26 +49,26 @@ const Contact = () => {
     <div className="min-h-screen flex flex-col pt-16 bg-neutral-950">
       <Navbar />
       <main className="flex-1 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 w-full">
-        <h1 className="text-3xl font-bold text-[#ecd381]">Contact Us</h1>
-        <p className="text-[#ecd381] mt-2">Get in touch with us anytime.</p>
+        <h1 className="text-3xl font-bold text-[#a89451]">Contact Us</h1>
+        <p className="text-[#a89451] mt-2">Get in touch with us anytime.</p>
         <div className="mt-6 p-6 sm:p-8 bg-neutral-900 rounded-xl border border-[#91752e]/60 shadow-sm">
-          <p className="text-[#ecd381] text-2xl font-bold">We're Here to Hear From You</p>
+          <p className="text-[#a89451] text-2xl font-bold">We're Here to Hear From You</p>
           <p className="text-[#ecd381] leading-relaxed mt-3 text-justify">At AKM Fragrance, your satisfaction matters to us. Whether you have questions about our perfumes, attars, product availability, or orders, we're always here to help.</p>
           <p className="text-[#ecd381] leading-relaxed mt-3 text-justify">Feel free to contact us for product details, recommendations, or any assistance. Our team will be happy to guide you in finding the perfect fragrance.</p>
-          <p className="text-[#ecd381] text-2xl font-bold mt-6">How We Can Help</p>
+          <p className="text-[#a89451] text-2xl font-bold mt-6">How We Can Help</p>
           <p className="text-[#ecd381] leading-relaxed mt-3 text-justify"><b className="text-[#ecd381]">General Inquiries</b> — Have a question about AKM Fragrance, our products, or anything else? Feel free to contact us.</p>
           <p className="text-[#ecd381] leading-relaxed mt-3 text-justify"><b className="text-[#ecd381]">Order Assistance</b> — Need help with an order, tracking, or delivery information? Our team is ready to assist you with any order-related queries.</p>
           <p className="text-[#ecd381] leading-relaxed mt-3 text-justify"><b className="text-[#ecd381]">Feedback & Suggestions</b> — Your feedback helps us grow. Whether it's a compliment or a suggestion, we'd love to hear it.</p>
           <p className="text-[#ecd381] leading-relaxed mt-3 text-justify"><b className="text-[#ecd381]">Partnership Opportunities</b> — Interested in collaborating with AKM Fragrance? We'd be happy to explore potential partnerships with you.</p>
-          <p className="text-[#ecd381] text-2xl font-bold mt-6">Our Approach to Communication</p>
+          <p className="text-[#a89451] text-2xl font-bold mt-6">Our Approach to Communication</p>
           <p className="text-[#ecd381] leading-relaxed mt-3 text-justify">We aim to communicate with respect, clarity, and honesty. While AKM Fragrance is a fragrance discovery platform and not a medical service, we are happy to assist with website-related questions and general inquiries whenever possible.</p>
           <p className="text-[#ecd381] leading-relaxed mt-3 text-justify">For questions about a specific product's ingredients, usage, safety, orders, shipping, refunds, or medical suitability, please contact the relevant product manufacturer or seller directly, as they are best positioned to provide accurate product-specific information.</p>
 
           {/* Contact Info & Form */}
           <div className="mt-8 pt-8 border-t border-[#91752e]/30 grid grid-cols-1 lg:grid-cols-2 gap-8 items-start">
             <div className="space-y-4">
-              <p className="text-[#ecd381] text-2xl font-bold">Get in Touch With Us</p>
-              <p className="text-[#ecd381] leading-relaxed text-justify">
+              <p className="text-[#a89451] text-2xl font-bold">Get in Touch With Us</p>
+              <p className="text-[#a89451] leading-relaxed text-justify">
                 We welcome your message and appreciate your interest in AKM Fragrance.
               </p>
 
