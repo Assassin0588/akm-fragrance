@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
+  <defs>
+    <linearGradient id="goldGrad" x1="18" y1="12" x2="102" y2="108" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f7e396" />
+      <stop offset="50%" stop-color="#d4af37" />
+      <stop offset="100%" stop-color="#9b762a" />
+    </linearGradient>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="120" y2="120" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#171410" />
+      <stop offset="100%" stop-color="#070707" />
+    </linearGradient>
+  </defs>
+
+  <!-- Rounded Luxury Badge -->
+  <rect x="4" y="4" width="112" height="112" rx="24" fill="url(#bgGrad)" stroke="url(#goldGrad)" stroke-width="3" />
+
+  <!-- Perfume Bottle Cap & Shoulders -->
+  <path d="M51 20 H69 L66 28 H54 Z" fill="url(#goldGrad)" />
+  <rect x="54.5" y="30" width="11" height="4.5" rx="1.5" fill="url(#goldGrad)" />
+  <path d="M46 46 V39 C46 37 47.5 36 49.5 36 H70.5 C72.5 36 74 37 74 39 V46" stroke="url(#goldGrad)" stroke-width="2.5" stroke-linecap="round" />
+
+  <!-- Rising Scent Wisp -->
+  <path d="M72 48 C81 40 87 30 82 17 C89 27 89 39 75 50 Z" fill="url(#goldGrad)" />
+  <path d="M76 52 C85 45 92 38 92 27 C95 36 90 47 78 54 Z" fill="url(#goldGrad)" opacity="0.85" />
+
+  <!-- AKM Monogram -->
+  <text
+    x="60"
+    y="76"
+    text-anchor="middle"
+    fill="url(#goldGrad)"
+    font-family="Georgia, 'Times New Roman', serif"
+    font-weight="700"
+    font-size="33"
+    letter-spacing="-1.5"
+  >AKM</text>
+
+  <!-- Divider & Subtitle -->
+  <line x1="22" y1="84" x2="98" y2="84" stroke="url(#goldGrad)" stroke-width="1.5" opacity="0.85" />
+  <text
+    x="60"
+    y="98"
+    text-anchor="middle"
+    fill="url(#goldGrad)"
+    font-family="Georgia, 'Times New Roman', serif"
+    font-weight="600"
+    font-size="10.5"
+    letter-spacing="2.2"
+  >FRAGRANCE</text>
+</svg>
