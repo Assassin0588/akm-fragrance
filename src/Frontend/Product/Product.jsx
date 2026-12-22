@@ -22,7 +22,7 @@ const products = [
     image: creed,
     title: "Aventus creed.",
     // description: "Advanced Mitochondrial Formula is a nutritional supplement designed to complement your wellness routine with a focus on cellular energy and vitality. Explore the formula and ingredient information to learn how it may fit alongside your everyday habits for healthy aging and an active lifestyle.",
-    price: "166.63$  ",
+    price: "500",
     
   },
   {
@@ -30,7 +30,7 @@ const products = [
     image: myself,
     title: "Myself",
     // description: "CleanseSana is a supplement featuring plant compounds and live bacterial cultures, presented for people interested in digestive wellness and a thoughtful daily routine. Review the product details and ingredients to see whether it matches your personal preferences and wellness goals.",
-    price: "155.10$ ",
+    price: "500",
 
   },
   {
@@ -38,7 +38,7 @@ const products = [
     image: janan,
     title: "Janan Sports.",
     // description: "CircO2 is marketed as an oxygen-booster and circulation-support supplement. It is positioned for adults interested in supporting healthy circulation, stamina, and an active lifestyle. Explore the product details and ingredients before deciding whether it belongs in your wellness routine.",
-    price: "128.64$ ",
+    price: "500",
 
   },
   {
@@ -46,7 +46,7 @@ const products = [
     image: creed2,
     title: "Aventus creed.",
     // description: "The Official Smoothie Diet is a 21-day digital program built around smoothie recipes and simple, practical meal ideas. It is designed for people who want an approachable structure, more fruit-and-vegetable options, and a straightforward way to explore smoothie-based meals.",
-    price: "26.83$ ",
+    price: "500",
 
   },
   {
@@ -54,7 +54,7 @@ const products = [
     image: zarar,
     title: "Zarar.",
     // description: "The Official Smoothie Diet is a 21-day digital program built around smoothie recipes and simple, practical meal ideas. It is designed for people who want an approachable structure, more fruit-and-vegetable options, and a straightforward way to explore smoothie-based meals.",
-    price: "26.83$ ",
+    price: "500",
 
   },
   {
@@ -62,7 +62,7 @@ const products = [
     image: sport,
     title: "Janan Sports.",
     // description: "The Official Smoothie Diet is a 21-day digital program built around smoothie recipes and simple, practical meal ideas. It is designed for people who want an approachable structure, more fruit-and-vegetable options, and a straightforward way to explore smoothie-based meals.",
-    price: "26.83$ ",
+    price: "500",
 
   },
   {
@@ -70,7 +70,7 @@ const products = [
     image: white,
     title: "White Oud.",
     // description: "The Official Smoothie Diet is a 21-day digital program built around smoothie recipes and simple, practical meal ideas. It is designed for people who want an approachable structure, more fruit-and-vegetable options, and a straightforward way to explore smoothie-based meals.",
-    price: "26.83$ ",
+    price: "500",
 
   },
   {
@@ -78,7 +78,7 @@ const products = [
     image: ofc,
     title: "Office For Men",
     // description: "The Official Smoothie Diet is a 21-day digital program built around smoothie recipes and simple, practical meal ideas. It is designed for people who want an approachable structure, more fruit-and-vegetable options, and a straightforward way to explore smoothie-based meals.",
-    price: "26.83$ ",
+    price: "500",
 
   },
   {
@@ -86,7 +86,7 @@ const products = [
     image: husn,
     title: "Husn-e-Yousaf.",
     // description: "The Official Smoothie Diet is a 21-day digital program built around smoothie recipes and simple, practical meal ideas. It is designed for people who want an approachable structure, more fruit-and-vegetable options, and a straightforward way to explore smoothie-based meals.",
-    price: "26.83$ ",
+    price: "500",
 
   },
   {
@@ -94,7 +94,7 @@ const products = [
     image: coolwater,
     title: "Cool Water.",
     // description: "The Official Smoothie Diet is a 21-day digital program built around smoothie recipes and simple, practical meal ideas. It is designed for people who want an approachable structure, more fruit-and-vegetable options, and a straightforward way to explore smoothie-based meals.",
-    price: "26.83$ ",
+    price: "500",
 
   },
   {
@@ -102,7 +102,7 @@ const products = [
     image: ghulaf,
     title: "Ghulaf-e-Kaaba.",
     // description: "The Official Smoothie Diet is a 21-day digital program built around smoothie recipes and simple, practical meal ideas. It is designed for people who want an approachable structure, more fruit-and-vegetable options, and a straightforward way to explore smoothie-based meals.",
-    price: "26.83$ ",
+    price: "500",
 
   },
  
@@ -160,7 +160,7 @@ const Product = () => {
           />
 
           {/* Sidebar (Full screen on mobile, right side drawer on desktop) */}
-          <div className="relative z-10 w-full md:w-1/2 md:max-w-2xl h-full bg-neutral-900 shadow-2xl flex flex-col overflow-y-auto animate-in slide-in-from-right duration-300">
+          <div className="relative z-10 w-full md:w-full md:max-w-xl h-full bg-neutral-900 shadow-2xl flex flex-col overflow-y-auto animate-in slide-in-from-right duration-300">
             {/* Header */}
             <div className="text-right p-4 border-b border-neutral-800 sticky top-0 bg-neutral-900 z-10">
               <button
@@ -189,7 +189,7 @@ const Product = () => {
             {/* Body */}
             <div className="p-6 flex-1 flex flex-col justify-between">
               <div>
-                <h2 className="text-5xl sm:text-2xl font-bold text-yellow-600 line-clamp-3 mb-3">
+                <h2 className="text-4xl sm:text-2xl font-bold text-yellow-600 line-clamp-3 mb-3">
                   {selectedProduct.title}
                 </h2>
                 {selectedProduct.description && (
@@ -200,14 +200,14 @@ const Product = () => {
                     </p>
                   </>
                 )}
-                <span className="inline-block text-4xl sm:text-2xl font-extrabold text-yellow-600">
+                <span className="inline-block text-3xl sm:text-2xl font-extrabold text-yellow-600">
                   Price : <span className="text-[#ecd381]">{selectedProduct.price}</span>
                 </span>
                 <p className="text-yellow-600 font-bold text-2xl mt-2">100ml</p>
               </div>
 
               {/* Actions */}
-              <div className="space-y-3 pt-4  mt-auto">
+              <div className="space-y-3 pt-4 mt-auto">
                 <button
                   type="button"
                   onClick={() => window.open(selectedProduct.link, '_blank')}

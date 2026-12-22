@@ -25,20 +25,23 @@ const Card = ({
       </div>
 
       <div className="flex flex-1 flex-col p-3.5 @3xs:p-5">
-        <div className="flex flex-row justify-between">
+        <div className="flex flex-row justify-between ">
         <h3 className="text-sm sm:text-xl font-bold text-yellow-600 line-clamp-2 md:line-clamp-1 hover:underline hover:cursor-pointer">
           {title}
         </h3>
-        <p className="text-sm sm:text-base text-[#c8ad68] font-semibold sm:mt-1 line-clamp-2">
+         </div>
+        <p className="text-sm sm:text-base text-[#c8ad68] font-semibold mt-1  line-clamp-2">
           100ml
         </p>
-        </div>
+       
 
         {/* Price & Action Buttons */}
 
-        <div className="mt-auto gap-2.5 sm:pt-3 pt-2 @3xs:flex-row @3xs:items-center @3xs:justify-between @3xs:gap-2">
+        <div className="mt-auto gap-2.5 sm:pt-1  @3xs:flex-row @3xs:items-center @3xs:justify-between @3xs:gap-2">
           <span className="text-sm sm:text-lg font-bold whitespace-nowrap text-yellow-600">
-            Price : </span><span className="text-sm sm:text-lg font-bold whitespace-nowrap text-[#c8ad68]">{price}</span>
+            Price : </span>
+            <span className="text-sm sm:text-lg font-bold whitespace-nowrap text-[#c8ad68]">
+              {price}</span>
           
 
           {/* buy now */}
